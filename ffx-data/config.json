@@ -110,37 +110,37 @@
         {
           "label": "WEEKLY",
           "name": "WEEKLY",
-          "price": 100
+          "price": 150
         },
         {
           "label": "2X WEEKLY",
           "name": "2X WEEKLY",
-          "price": 200
+          "price": 300
         },
         {
           "label": "3X WEEKLY",
           "name": "3X WEEKLY",
-          "price": 300
+          "price": 450
         },
         {
           "label": "MONTHLY",
           "name": "MONTHLY",
-          "price": 650
+          "price": 730
         },
         {
           "label": "2X MONTHLY",
           "name": "2X MONTHLY",
-          "price": 1300
+          "price": 140
         },
         {
           "label": "1X WEEKLY+1X MONTHLY",
           "name": "1X WEEKLY+1X MONTHLY",
-          "price": 750
+          "price": 830
         },
         {
           "label": "3X WEEKLY+1X MONTHLY",
           "name": "3X WEEKLY+1X MONTHLY",
-          "price": 850
+          "price": 950
         }
       ]
     },
